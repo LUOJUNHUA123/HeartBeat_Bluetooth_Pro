@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/resource">
+        <file>HeartBeat.gif</file>
+    </qresource>
+</RCC>
